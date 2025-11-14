@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    tools:context=".MainActivity">
+
+    <!-- Дисплей калькулятора -->
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.3"
+        android:gravity="bottom|end"
+        android:padding="16dp"
+        android:text="0"
+        android:textColor="@color/white"
+        android:textSize="64sp"
+        android:maxLines="1"
+        android:ellipsize="start"
+        tools:text="12345.67" />
+
+    <!-- Сетка кнопок -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.7"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:padding="4dp">
+
+        <!-- Ряд 1: C, /, *, - -->
+        <!-- Для простоты, все кнопки имеют одинаковый стиль -->
+        <Button
+            android:id="@+id/buttonC"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="C"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/buttonDivide"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="/"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/buttonMultiply"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="*"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_gray"
+            android:layout_margin="4dp"/>
+
+        <Button            android:id="@+id/buttonMinus"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="-"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_gray"
+            android:layout_margin="4dp"/>
+
+        <!-- Ряд 2: 7, 8, 9, + -->
+        <Button
+            android:id="@+id/button7"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="7"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/button8"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="8"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/button9"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="9"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/buttonPlus"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="+"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_gray"
+            android:layout_margin="4dp"/>
+
+        <!-- Ряд 3: 4, 5, 6, - -->
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="4"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/button5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="5"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/button6"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="6"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <!-- Кнопка "=" занимает две строки -->
+        <Button
+            android:id="@+id/buttonEquals"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="2"
+            android:layout_rowSpan="2"
+            android:layout_gravity="fill_vertical"
+            android:text="="
+            android:textSize="50sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/light_gray"
+            android:layout_margin="4dp"/>
+
+        <!-- Ряд 4: 1, 2, 3 -->
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="1"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="2"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="3"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+
+        <!-- Ряд 5: 0, . -->
+        <Button
+            android:id="@+id/button0"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="2"
+            android:layout_columnSpan="2"
+            android:layout_rowWeight="1"
+            android:text="0"
+            android:textSize="32sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+        <Button
+            android:id="@+id/buttonDot"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:text="."
+            android:textSize="33sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/dark_gray"
+            android:layout_margin="4dp"/>
+
+    </GridLayout>
+
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color> <!-- Черный фон -->
+    <color name="dark_gray">#FF333333</color> <!-- Темно-серый для кнопок -->
+    <color name="white">#FFFFFFFF</color> <!-- Белый текст -->
+    <color name="light_gray">#FF888888</color> <!-- Светло-серый для операторов и "=" -->
+</resources>
